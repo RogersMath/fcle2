@@ -1,0 +1,1302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FCLE Competency Two: The United States Constitution — Study Guide and Question Bank</title>
+<meta name="description" content="Study guide and 60-question practice bank for Competency Two of the Florida Civic Literacy Examination: the articles, amendments, ratification debate, and clauses of the United States Constitution.">
+<meta name="author" content="{[PRESENTER FULL NAME NEEDED]}">
+<meta property="og:title" content="FCLE Competency Two: The United States Constitution">
+<meta property="og:description" content="Study guide and 60 practice questions with full explanations, covering the articles, amendments, and clauses of the Constitution.">
+<meta property="og:type" content="article">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "FCLE Competency Two: The United States Constitution",
+  "description": "Study guide and 60-question practice bank covering the articles, amendments, selective incorporation, ratification debate, and clauses assessed by Competency Two of the Florida Civic Literacy Examination.",
+  "inLanguage": "en",
+  "learningResourceType": ["Study guide", "Practice questions"],
+  "educationalLevel": "Postsecondary",
+  "teaches": "The articles, amendments, and clauses of the United States Constitution and their application",
+  "isAccessibleForFree": true,
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "provider": {"@type": "CollegeOrUniversity", "name": "Palm Beach State College"}
+}
+</script>
+<style>
+:root{
+  --paper:#FCFBF8;
+  --ink:#16202B;
+  --muted:#4A5560;
+  --verdigris:#14675C;
+  --verdigris-bright:#2E8C7E;
+  --brass:#8A6516;
+  --wrong:#9B2226;
+  --rule:#DCD8CE;
+  --tint-green:#E8F1EE;
+  --tint-red:#FBEEEE;
+  --tint-grey:#F2F0EA;
+  --serif: Georgia, 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Times New Roman', serif;
+  --mono: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+  --sans: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font-family:var(--serif); font-size:1.0625rem; line-height:1.65;
+}
+.skip{
+  position:absolute; inset-inline-start:-9999px; top:0; z-index:100;
+  background:var(--ink); color:var(--paper); padding:.75rem 1rem;
+  font-family:var(--sans); text-decoration:none;
+}
+.skip:focus{inset-inline-start:0}
+:focus-visible{outline:3px solid var(--verdigris); outline-offset:3px}
+.wrap{max-width:44rem; margin:0 auto; padding:0 1.25rem}
+
+/* ---- sticky jump nav ---- */
+.jump{
+  position:sticky; top:0; z-index:50;
+  background:var(--paper); border-bottom:1px solid var(--rule);
+}
+.jumpinner{display:flex; align-items:center; gap:1rem; padding-block:.55rem; overflow-x:auto}
+.jumpinner::-webkit-scrollbar{height:0}
+.jumpmark{
+  font-family:var(--mono); font-size:.7rem; letter-spacing:.1em; text-transform:uppercase;
+  color:var(--brass); white-space:nowrap; flex:0 0 auto
+}
+.jump ul{display:flex; gap:.15rem; list-style:none; margin:0; padding:0; flex:1 1 auto}
+.jump a{
+  display:block; white-space:nowrap; text-decoration:none;
+  font-family:var(--sans); font-size:.85rem; color:var(--muted);
+  padding:.35rem .6rem; border-radius:2px
+}
+.jump a:hover{color:var(--verdigris); background:var(--tint-green)}
+.jump a[aria-current="true"]{color:var(--verdigris); background:var(--tint-green); font-weight:600}
+h2[id], #quiz, #sources{scroll-margin-top:4rem}
+@media (max-width:34rem){
+  .jumpinner{gap:.6rem}
+  .jump a{font-size:.8rem; padding:.35rem .45rem}
+}
+main{padding-block:0}
+
+/* ---- masthead ---- */
+.masthead{border-bottom:1px solid var(--rule); padding-block:2.5rem 2rem; margin-bottom:2.5rem}
+.eyebrow{
+  font-family:var(--mono); font-size:.75rem; letter-spacing:.14em;
+  text-transform:uppercase; color:var(--verdigris); margin:0 0 .9rem
+}
+h1{
+  font-size:clamp(1.9rem,6vw,2.9rem); line-height:1.12; margin:0 0 .6rem;
+  font-weight:normal; letter-spacing:-.015em
+}
+.sub{font-size:1.3rem; color:var(--muted); letter-spacing:.01em; margin:.1rem 0 0; line-height:1.35}
+.lede{font-size:1.15rem; color:var(--muted); margin:1.2rem 0 0}
+
+/* ---- the tally: exam numbers ---- */
+.tally{
+  list-style:none; padding:1.25rem 0 0; margin:1.75rem 0 0;
+  border-top:1px solid var(--rule);
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(7rem,1fr)); gap:1.25rem
+}
+.tally dt{font-family:var(--mono); font-size:1.75rem; color:var(--brass); line-height:1}
+.tally dd{margin:.35rem 0 0; font-family:var(--sans); font-size:.82rem; color:var(--muted); line-height:1.4}
+
+h2{
+  font-size:1.6rem; line-height:1.2; font-weight:normal; margin:3.5rem 0 1rem;
+  letter-spacing:-.01em
+}
+h3{font-size:1.28rem; line-height:1.25; font-weight:normal; margin:0 0 .5rem}
+h3.mini{font-family:var(--sans); font-size:1rem; font-weight:600; margin:1.8rem 0 .5rem}
+p{margin:0 0 1rem}
+a{color:var(--verdigris)}
+strong{font-weight:600}
+.small-caps{font-variant:small-caps; letter-spacing:.04em}
+
+/* ---- principle entries: the ledger spine ---- */
+.principle{
+  display:grid; grid-template-columns:3.25rem 1fr; gap:0 1.25rem;
+  padding-block:1.9rem; border-top:1px solid var(--rule)
+}
+.principle .num{
+  font-family:var(--mono); font-size:1.35rem; color:var(--brass);
+  line-height:1.3; padding-top:.1rem
+}
+.principle .body{min-width:0}
+.principle p{margin:0 0 .8rem}
+.principle p:last-child{margin-bottom:0}
+.label{
+  font-family:var(--mono); font-size:.7rem; letter-spacing:.12em;
+  text-transform:uppercase; color:var(--muted); display:block; margin:1rem 0 .3rem
+}
+.onexam{
+  background:var(--tint-green); padding:.9rem 1rem; margin-top:1.1rem;
+  font-family:var(--sans); font-size:.92rem; line-height:1.55
+}
+.onexam .label{margin-top:0; color:var(--verdigris)}
+.trap{font-family:var(--sans); font-size:.92rem; line-height:1.55; background:var(--tint-grey); padding:.9rem 1rem; margin-top:.8rem}
+.trap .label{margin-top:0}
+blockquote{
+  margin:0 0 1rem; padding-inline-start:1rem; border-inline-start:2px solid var(--rule);
+  font-style:italic; color:var(--muted)
+}
+blockquote cite{display:block; font-style:normal; font-size:.82rem; font-family:var(--sans); margin-top:.45rem}
+@media (max-width:34rem){
+  .principle{grid-template-columns:1fr; gap:0}
+  .principle .num{font-size:1rem; margin-bottom:.35rem}
+}
+
+/* ---- quiz ---- */
+#quiz{border-top:1px solid var(--rule); margin-top:3.5rem; padding-top:2rem}
+.panel{background:var(--tint-grey); padding:1.5rem; margin-top:1.5rem}
+.btn{
+  font-family:var(--sans); font-size:.95rem; font-weight:500;
+  background:var(--verdigris); color:#fff; border:1px solid var(--verdigris);
+  padding:.7rem 1.3rem; cursor:pointer; border-radius:2px
+}
+.btn:hover{background:var(--verdigris-bright); border-color:var(--verdigris-bright)}
+.btn.ghost{background:transparent; color:var(--verdigris)}
+.btn.ghost:hover{background:var(--tint-green); color:var(--verdigris)}
+.btn[disabled]{opacity:.45; cursor:not-allowed}
+.btnrow{display:flex; flex-wrap:wrap; gap:.6rem; margin-top:1.2rem}
+
+.qmeta{
+  display:flex; flex-wrap:wrap; gap:.5rem 1rem; align-items:baseline;
+  font-family:var(--mono); font-size:.72rem; letter-spacing:.1em;
+  text-transform:uppercase; color:var(--muted); margin-bottom:1rem
+}
+.qmeta .type{color:var(--verdigris)}
+.bar{height:3px; background:var(--rule); margin-bottom:1.5rem}
+.bar>span{display:block; height:100%; background:var(--verdigris); width:0; transition:width .25s}
+.stim{
+  background:var(--paper); border:1px solid var(--rule); padding:1rem 1.1rem; margin-bottom:1.1rem;
+  font-style:italic
+}
+.stim cite{display:block; font-style:normal; font-family:var(--sans); font-size:.8rem; color:var(--muted); margin-top:.5rem}
+.stem{font-size:1.1rem; margin:0 0 1.2rem}
+.opts{list-style:none; margin:0; padding:0; display:grid; gap:.5rem}
+.opt{
+  display:grid; grid-template-columns:1.9rem 1fr; align-items:start; gap:.6rem;
+  width:100%; text-align:start; font-family:var(--serif); font-size:1rem; line-height:1.5;
+  background:var(--paper); border:1px solid var(--rule); padding:.8rem .9rem;
+  cursor:pointer; color:var(--ink); border-radius:2px
+}
+.opt:hover:not([disabled]){border-color:var(--verdigris)}
+.opt .key{font-family:var(--mono); font-size:.85rem; color:var(--muted)}
+.opt[aria-pressed="true"]{border-color:var(--verdigris); border-width:2px; padding:calc(.8rem - 1px) calc(.9rem - 1px)}
+.opt.is-right{background:var(--tint-green); border-color:var(--verdigris)}
+.opt.is-wrong{background:var(--tint-red); border-color:var(--wrong)}
+.opt[disabled]{cursor:default}
+.verdict{font-family:var(--sans); font-weight:600; margin:1.3rem 0 .6rem}
+.verdict.right{color:var(--verdigris)}
+.verdict.wrong{color:var(--wrong)}
+.rats{list-style:none; margin:0; padding:0; display:grid; gap:.7rem; font-size:.97rem}
+.rats li{display:grid; grid-template-columns:1.9rem 1fr; gap:.6rem}
+.rats .key{font-family:var(--mono); font-size:.85rem; color:var(--muted)}
+.hint{font-family:var(--sans); font-size:.82rem; color:var(--muted); margin-top:1.2rem}
+
+/* ---- ledger ---- */
+table{border-collapse:collapse; width:100%; font-size:.92rem; margin-top:1rem}
+caption{text-align:start; font-family:var(--sans); font-size:.9rem; color:var(--muted); margin-bottom:.6rem}
+th,td{text-align:start; padding:.5rem .4rem; border-bottom:1px solid var(--rule)}
+th{font-family:var(--sans); font-size:.8rem; font-weight:600}
+td.n,th.n{text-align:end; font-family:var(--mono); white-space:nowrap}
+.weak td{color:var(--wrong)}
+.vh{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+
+footer{border-top:1px solid var(--rule); margin-top:4rem; padding:2rem 0 3.5rem; font-size:.9rem; color:var(--muted)}
+footer h2{font-size:1.1rem; margin:0 0 .8rem}
+footer ol{padding-inline-start:1.2rem}
+footer li{margin-bottom:.5rem}
+@media print{.panel,.btn,#quiz,.jump{display:none}}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="jump" aria-label="Jump to a section">
+  <div class="wrap jumpinner">
+    <span class="jumpmark" aria-hidden="true">FCLE&nbsp;2</span>
+    <ul>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#articles">Articles</a></li>
+      <li><a href="#amendments">Amendments</a></li>
+      <li><a href="#ratification">Ratification</a></li>
+      <li><a href="#clauses">Clauses</a></li>
+      <li><a href="#quiz">Practice</a></li>
+      <li><a href="#sources">Sources</a></li>
+      <li><a href="fcle-competency-1.html">Competency 1</a></li>
+      <li><a href="flashcards.html">Flashcards</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="masthead">
+  <div class="wrap">
+    <p class="eyebrow">Florida Civic Literacy Examination &middot; Competency Two</p>
+    <h1>The United States Constitution</h1>
+    <p class="sub">The articles, the amendments, the ratification debate, and the clauses &mdash; study guide and practice questions</p>
+    <p class="lede">Covers the four areas the state lists for this competency, with sixty practice questions and full explanations.</p>
+    <dl class="tally">
+      <div><dt>80</dt><dd>questions on the full exam</dd></div>
+      <div><dt>20</dt><dd>drawn from this competency</dd></div>
+      <div><dt>48</dt><dd>correct answers needed to pass</dd></div>
+      <div><dt>60%</dt><dd>the passing score</dd></div>
+    </dl>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+<h2 id="overview">FCLE Test Overview</h2>
+
+<p>The exam has 80 multiple-choice questions, 20 from each of four competencies. This page covers the second: the Constitution and how it is applied.</p>
+
+<p>State guidance describes items written at mixed levels of complexity. A question may ask you to recall, explain, interpret, categorize, or draw a conclusion, and it may be built on a primary source excerpt, a chart, or a short scenario. For this competency in particular, that means you will see constitutional text and be asked what it does.</p>
+
+<p>The state lists four areas here: the articles and the types of power they create, the amendments and selective incorporation, the Federalist and Anti-Federalist arguments over ratification, and eight specifically named clauses. The sixteen topics below cover all four.</p>
+
+<p>The practice questions use the same proportions as the exam: about two in five recall, two in five interpretation of a source, and one in five application to a scenario. They are shuffled so consecutive questions rarely cover the same topic.</p>
+
+<h3 class="mini">Test-Taking Strategies</h3>
+<p><strong>Read the excerpt before the options.</strong> Decide what the passage says, then find the option that matches. Reading the options first pulls you toward whichever one sounds familiar.</p>
+<p><strong>Read every option before answering.</strong> More than one is often defensible. The exam asks for the best fit.</p>
+<p><strong>Note the exact wording.</strong> Two-thirds and three-fourths do different jobs in Article V. <em>Person</em> and <em>citizen</em> are not interchangeable in the Fourteenth Amendment. Wrong answers are built from these near misses.</p>
+<p><strong>Answer from the material, not from opinion.</strong> Some of these topics are politically contested. The exam tests what the Constitution says, not how well any government has applied it.</p>
+
+<h2 id="articles">Part One: The Articles</h2>
+<p>The Constitution has a preamble and seven articles. The first three create the branches. The last four handle relations among the states, amendment, supremacy, and ratification.</p>
+
+<div class="principle">
+  <div class="num">01</div>
+  <div class="body">
+    <h3>Article I: The Legislative Branch</h3>
+    <p>Article I is the longest article in the Constitution, and it comes first on purpose. Congress writes the law.</p>
+    <p><strong>The House of Representatives.</strong> 435 members, apportioned by population and reapportioned after each census. Two-year terms. Minimum age 25, a citizen for seven years, and a resident of the state. The House chooses its own Speaker and holds the <strong>sole power of impeachment</strong>.</p>
+    <p><strong>The Senate.</strong> 100 members, two per state regardless of population. Six-year terms, with one third up for election every two years. Minimum age 30, a citizen for nine years. The Vice President serves as President of the Senate and votes only to break a tie. The Senate holds the <strong>sole power to try impeachments</strong>, and conviction requires two-thirds.</p>
+    <div class="trap"><span class="label">Common trap</span>House 25, Senate 30, President 35. Three different ages, and the exam will offer you scrambled versions of them.</div>
+    <div class="onexam"><span class="label">On the exam</span>Expect a straight comparison of the two chambers, and expect at least one question on which chamber impeaches versus which chamber tries the case. The House brings charges; the Senate holds the trial.</div>
+  </div>
+</div>
+
+<div class="principle">
+  <div class="num">02</div>
+  <div class="body">
+    <h3>Article I: Powers and Limits</h3>
+    <p><strong>Section 8</strong> lists the enumerated powers: tax, borrow, regulate commerce, establish naturalization rules, coin money, run the post office, grant patents and copyrights, declare war, raise and support armies, and make all laws necessary and proper to carry those out.</p>
+    <p><strong>Section 7</strong> sets the legislative process, including the veto. The President may sign a bill, veto it, or let it become law without a signature. Congress overrides a veto with <strong>two-thirds of both chambers</strong>.</p>
+    <blockquote>All Bills for raising Revenue shall originate in the House of Representatives.<cite>U.S. Constitution, Article I, Section 7</cite></blockquote>
+    <p><strong>Section 9</strong> limits Congress: no bill of attainder, no ex post facto law, no suspension of habeas corpus except in rebellion or invasion, no titles of nobility, and no acceptance of foreign gifts or titles without congressional consent. <strong>Section 10</strong> applies parallel limits to the states, which also may not make treaties or coin money.</p>
+    <div class="onexam"><span class="label">On the exam</span>Learn three terms cold. A <strong>bill of attainder</strong> punishes a named person without a trial. An <strong>ex post facto law</strong> criminalizes conduct after it happened. <strong>Habeas corpus</strong> requires that a detained person be brought before a judge.</div>
+  </div>
+</div>
+
+<div class="principle">
+  <div class="num">03</div>
+  <div class="body">
+    <h3>Article II: The Executive Branch</h3>
+    <p>Article II creates the presidency. A four-year term. The requirements are <strong>35 years old, a natural born citizen, and a resident for fourteen years</strong>.</p>
+    <p>The President's powers: Commander in Chief of the armed forces, negotiating treaties with the advice and consent of two-thirds of the Senate, appointing ambassadors, judges, and officers subject to Senate confirmation, granting pardons except in cases of impeachment, and delivering information on the state of the union.</p>
+    <blockquote>...he shall take Care that the Laws be faithfully executed.<cite>U.S. Constitution, Article II, Section 3</cite></blockquote>
+    <p>That sentence is the <strong>Take Care Clause</strong>, and it is the clearest statement of what the executive branch is for: carrying out laws that Congress wrote.</p>
+    <p>Section 4 provides for removal on impeachment for and conviction of treason, bribery, or other high crimes and misdemeanors.</p>
+    <div class="trap"><span class="label">Common trap</span>Congress declares war. The President is Commander in Chief. Both are true at once, and a question about war powers is usually testing whether you can hold both.</div>
+    <div class="onexam"><span class="label">On the exam</span>Treaties and appointments are the standard checks-and-balances examples: the President acts, the Senate consents.</div>
+  </div>
+</div>
+
+<div class="principle">
+  <div class="num">04</div>
+  <div class="body">
+    <h3>Article III: The Judicial Branch</h3>
+    <p>Article III is strikingly short. It creates one Supreme Court and leaves the rest to Congress: &ldquo;such inferior Courts as the Congress may from time to time ordain and establish.&rdquo;</p>
+    <p>Federal judges hold office <strong>during good behavior</strong>, which in practice means for life, and their salaries cannot be reduced while they serve. Both provisions exist to insulate judges from political pressure.</p>
+    <p><strong>The federal court structure:</strong> 94 district courts (trial), 13 courts of appeals (review), and the Supreme Court at the top. Most cases move upward through those three levels.</p>
+    <p>Article III also defines treason narrowly: levying war against the United States, or adhering to its enemies. Conviction requires two witnesses to the same overt act or a confession in open court.</p>
+    <div class="trap"><span class="label">Common trap</span>Two things are missing from Article III that people assume are in it. <strong>The number of justices</strong> is set by Congress, not the Constitution; nine has been the number since 1869. And <strong>judicial review</strong> appears nowhere in the text. The Court claimed it in <em>Marbury v. Madison</em>, 1803.</div>
+  </div>
+</div>
+
+<div class="principle">
+  <div class="num">05</div>
+  <div class="body">
+    <h3>Articles IV through VII</h3>
+    <p>Four shorter articles, one job each. The state guide asks you to know the general content of all four.</p>
+    <p><strong>Article IV &mdash; the states.</strong> Full Faith and Credit requires each state to honor the others' public acts, records, and judicial proceedings. Privileges and Immunities bars unreasonable discrimination against out-of-state citizens. Extradition returns fugitives. Congress admits new states, and no state may be formed inside another without consent. Section 4 guarantees every state a republican form of government.</p>
+    <p><strong>Article V &mdash; amendment.</strong> Covered in detail below.</p>
+    <p><strong>Article VI &mdash; supremacy.</strong> The Constitution and valid federal law are the supreme law of the land. It also requires officials to swear an oath to support the Constitution, and states that <strong>no religious test</strong> may ever be required for office. That clause predates the First Amendment by four years.</p>
+    <p><strong>Article VII &mdash; ratification.</strong> Nine of thirteen states were sufficient to establish the Constitution. New Hampshire was the ninth, in June 1788.</p>
+    <div class="onexam"><span class="label">On the exam</span>Memorize which article holds which clause. Full Faith and Credit is IV. Amendment is V. Supremacy is VI. Ratification is VII.</div>
+  </div>
+</div>
+
+<div class="principle">
+  <div class="num">06</div>
+  <div class="body">
+    <h3>Types of Power</h3>
+    <p>Four categories, and the exam asks you to sort examples into them.</p>
+    <p><strong>Enumerated</strong> (also called expressed or delegated) &mdash; listed in the Constitution, federal. War, currency, treaties, interstate commerce, naturalization.</p>
+    <p><strong>Implied</strong> &mdash; federal, not listed, drawn from the Necessary and Proper Clause. Established in <em>McCulloch v. Maryland</em>, 1819.</p>
+    <p><strong>Reserved</strong> &mdash; state, under the Tenth Amendment. Licensing, education, the drinking age, most criminal law.</p>
+    <p><strong>Concurrent</strong> &mdash; held by both. Taxing, borrowing, establishing courts, building roads.</p>
+    <blockquote>To make all Laws which shall be necessary and proper for carrying into Execution the foregoing Powers...<cite>U.S. Constitution, Article I, Section 8</cite></blockquote>
+    <div class="onexam"><span class="label">On the exam</span>The Necessary and Proper Clause is also called the <strong>Elastic Clause</strong>. Both names appear in questions.</div>
+  </div>
+</div>
+
+<h2 id="amendments">Part Two: Amendments and Selective Incorporation</h2>
+
+<div class="principle">
+  <div class="num">07</div>
+  <div class="body">
+    <h3>The Amendment Process</h3>
+    <p>Article V creates two stages, and each stage has two possible routes.</p>
+    <p><strong>To propose:</strong> a two-thirds vote of both houses of Congress, or a convention called by two-thirds of state legislatures. The convention route has never been used.</p>
+    <p><strong>To ratify:</strong> three-fourths of state legislatures, or three-fourths of state conventions. Congress chooses which. Only the Twenty-first Amendment was ratified by conventions.</p>
+    <p>Two-thirds, then three-fourths. With fifty states, three-fourths means <strong>38</strong>.</p>
+    <p>The result is a document that has changed 27 times since 1789, and ten of those arrived together in 1791. That difficulty is deliberate: the framers wanted change to be possible but not casual.</p>
+    <div class="trap"><span class="label">Common trap</span>The President has no role in the amendment process. No signature, no veto.</div>
+  </div>
+</div>
+
+<div class="principle">
+  <div class="num">08</div>
+  <div class="body">
+    <h3>The Bill of Rights</h3>
+    <p>The first ten amendments, ratified in 1791, drafted largely by James Madison. Know what each one does.</p>
+    <p><strong>1.</strong> Religion, speech, press, assembly, petition. <strong>2.</strong> Right to bear arms. <strong>3.</strong> No quartering of troops. <strong>4.</strong> No unreasonable searches and seizures; warrants require probable cause. <strong>5.</strong> Grand jury, double jeopardy, self-incrimination, due process, and just compensation for property taken.</p>
+    <p><strong>6.</strong> Speedy public trial, impartial jury, notice of charges, confronting witnesses, assistance of counsel. <strong>7.</strong> Jury trial in civil cases. <strong>8.</strong> No excessive bail or fines, no cruel and unusual punishment. <strong>9.</strong> Rights not listed are still retained by the people. <strong>10.</strong> Powers not delegated are reserved to the states or the people.</p>
+    <div class="onexam"><span class="label">On the exam</span>Four, five, six, and eight cover criminal procedure and get tested heavily. Nine and ten are conceptual and get tested differently: nine answers the Federalist objection to listing rights, and ten anchors federalism.</div>
+  </div>
+</div>
+
+<div class="principle">
+  <div class="num">09</div>
+  <div class="body">
+    <h3>The Reconstruction Amendments</h3>
+    <p>Three amendments, passed together after the Civil War, in a sequence worth memorizing.</p>
+    <p><strong>Thirteenth, 1865</strong> &mdash; abolished slavery and involuntary servitude.</p>
+    <p><strong>Fourteenth, 1868</strong> &mdash; defined citizenship, and applied due process and equal protection to the states. This is the most heavily tested amendment on the exam.</p>
+    <p><strong>Fifteenth, 1870</strong> &mdash; barred denial of the vote on account of race, color, or previous condition of servitude.</p>
+    <blockquote>All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States and of the State wherein they reside.<cite>U.S. Constitution, Amendment XIV, Section 1</cite></blockquote>
+    <div class="trap"><span class="label">Common trap</span>Section 1 of the Fourteenth uses <em>citizen</em> in the sentence above, then switches to <em>person</em> for due process and equal protection. That switch was deliberate, and it is tested.</div>
+  </div>
+</div>
+
+<div class="principle">
+  <div class="num">10</div>
+  <div class="body">
+    <h3>Voting Amendments</h3>
+    <p>Five amendments expanded the electorate, and four of them share a phrase: <em>shall not be denied or abridged</em>. Each removes one specific barrier rather than granting a general right to vote.</p>
+    <p><strong>Fifteenth, 1870</strong> &mdash; race. <strong>Nineteenth, 1920</strong> &mdash; sex. <strong>Twenty-fourth, 1964</strong> &mdash; poll taxes in federal elections. <strong>Twenty-sixth, 1971</strong> &mdash; age, for citizens eighteen and older.</p>
+    <p>Two more belong here. The <strong>Seventeenth, 1913</strong>, moved the selection of senators from state legislatures to the voters. The <strong>Twenty-third, 1961</strong>, gave the District of Columbia electors in presidential elections.</p>
+    <div class="onexam"><span class="label">On the exam</span>Expect to match an amendment to the barrier it removed. Wyoming Territory extended the vote to women in 1869, decades before the Nineteenth, and that fact appears in questions about the difference between state and national action.</div>
+  </div>
+</div>
+
+<div class="principle">
+  <div class="num">11</div>
+  <div class="body">
+    <h3>Structural Amendments</h3>
+    <p>The rest reshape how government operates.</p>
+    <p><strong>Eleventh, 1795</strong> &mdash; limits suits against states in federal court. <strong>Twelfth, 1804</strong> &mdash; separate electoral ballots for President and Vice President. <strong>Sixteenth, 1913</strong> &mdash; authorized the federal income tax.</p>
+    <p><strong>Eighteenth, 1919</strong> &mdash; Prohibition. <strong>Twenty-first, 1933</strong> &mdash; repealed it, and is the only amendment ratified by state conventions.</p>
+    <p><strong>Twentieth, 1933</strong> &mdash; moved the start of presidential and congressional terms, shortening the lame-duck period. <strong>Twenty-second, 1951</strong> &mdash; limits a president to two terms. <strong>Twenty-fifth, 1967</strong> &mdash; presidential succession and disability. <strong>Twenty-seventh, 1992</strong> &mdash; congressional pay changes cannot take effect until after the next House election.</p>
+    <div class="onexam"><span class="label">On the exam</span>The Eighteenth and Twenty-first as a repeal pair is a favorite item. So is the Twenty-seventh, which was proposed in 1789 and ratified 203 years later.</div>
+  </div>
+</div>
+
+<div class="principle">
+  <div class="num">12</div>
+  <div class="body">
+    <h3>Selective Incorporation</h3>
+    <p>Originally, the Bill of Rights restrained only the federal government. A city could restrict your speech and the First Amendment offered no remedy.</p>
+    <p>The Fourteenth Amendment changed that, though not all at once. Through <strong>selective incorporation</strong>, the Supreme Court has applied most Bill of Rights protections to state and local government one case at a time, using the Fourteenth Amendment's Due Process Clause.</p>
+    <p>This is why a Fourth Amendment claim can be brought against city police today, and why a First Amendment claim can be brought against a public school district.</p>
+    <div class="onexam"><span class="label">On the exam</span>The state guide names selective incorporation specifically, and flags that it should be understood inside the context of federalism. If a question asks how a Bill of Rights protection reaches a state or a city, the answer runs through the Fourteenth Amendment.</div>
+  </div>
+</div>
+
+<div class="principle">
+  <div class="num">13</div>
+  <div class="body">
+    <h3>Safeguards and Limits on Rights</h3>
+    <p>The state guide asks for both halves: how the Constitution <em>safeguards</em> rights, and the reasons and ways rights may be <em>limited</em>.</p>
+    <p><strong>The safeguards</strong> are the Bill of Rights itself, judicial review, due process, equal protection, and incorporation against the states.</p>
+    <p><strong>The limits</strong> are real. No right is absolute. Speech creating a genuine danger may be restricted. Neutral rules governing the <strong>time, place, and manner</strong> of expression are permitted so long as they apply to everyone regardless of message. Courts weigh the right against the government's justification.</p>
+    <p>The dividing line worth learning: a rule that regulates <em>when and where</em> is usually allowed. A rule that sorts people by <em>what they are saying</em> usually is not.</p>
+    <div class="onexam"><span class="label">On the exam</span>An option stating that a right is absolute is almost always incorrect. Look for the option that names a limit and a reason for it.</div>
+  </div>
+</div>
+
+<div class="principle">
+  <div class="num">14</div>
+  <div class="body">
+    <h3>Citizenship and Voter Turnout</h3>
+    <p><strong>Citizenship.</strong> The Fourteenth Amendment makes anyone born or naturalized in the United States, and subject to its jurisdiction, a citizen. Article I, Section 8 gives Congress power to set a uniform rule of naturalization. Citizenship and residency requirements also gate federal office: seven years for the House, nine for the Senate, and natural born citizenship for the presidency.</p>
+    <p><strong>Voter turnout.</strong> The state guide lists this as testable. The factors that consistently matter: age, education, and income; registration requirements and how easy voting is made; the type and visibility of the election; and how competitive the race is.</p>
+    <p>Presidential elections draw far more voters than midterms, and midterms draw more than local elections. That gap is the clearest single illustration of the election-type factor.</p>
+  </div>
+</div>
+
+<h2 id="ratification">Part Three: The Ratification Debate</h2>
+
+<div class="principle">
+  <div class="num">15</div>
+  <div class="body">
+    <h3>Federalists and Anti-Federalists</h3>
+    <p>After the Convention adjourned in September 1787, the country spent nearly a year arguing about whether to adopt what it had produced.</p>
+    <p><strong>Federalists</strong> supported ratification and wanted a stronger national government. <strong>Alexander Hamilton, James Madison, and John Jay</strong> wrote the Federalist Papers in 1787 and 1788 under the pen name <strong>Publius</strong>. Their argument: the Articles of Confederation had failed, and a national government needed real power to work. Hamilton argued in Federalist No. 84 that a bill of rights was unnecessary and even risky, because listing rights implies that unlisted ones are unprotected.</p>
+    <p><strong>Anti-Federalists</strong> opposed ratification as written. <strong>Patrick Henry, George Mason, Richard Henry Lee</strong>, and writers using names like <strong>Brutus</strong> and <strong>Cato</strong>. Their argument: a national government spread across so large a territory would be too distant to represent anyone properly, and without a bill of rights nothing restrained it.</p>
+    <p><strong>How it resolved.</strong> Ratification was close in several states and turned on a promise. The Anti-Federalists got their bill of rights, drafted by Madison in the First Congress and ratified in 1791. The Ninth Amendment exists to answer Hamilton's specific objection.</p>
+    <div class="trap"><span class="label">Common trap</span>Thomas Jefferson was in France during the ratification debate and belonged to neither camp. He is a frequent wrong answer in questions about the Federalist Papers.</div>
+  </div>
+</div>
+
+<h2 id="clauses">Part Four: The Clauses</h2>
+<p>The state names eight clauses specifically. Learn what each one does and where it lives.</p>
+
+<div class="principle">
+  <div class="num">16</div>
+  <div class="body">
+    <h3>The Eight Named Clauses</h3>
+    <p><strong>Supremacy Clause</strong> &mdash; Article VI. Valid federal law prevails over conflicting state law.</p>
+    <p><strong>Full Faith and Credit Clause</strong> &mdash; Article IV, Section 1. States honor each other's acts, records, and judgments.</p>
+    <p><strong>Commerce Clause</strong> &mdash; Article I, Section 8. Congress regulates trade with foreign nations, among the states, and with Indian tribes. A major source of federal authority.</p>
+    <p><strong>Emoluments Clause</strong> &mdash; Article I, Section 9. Federal officeholders may not accept gifts, payments, or titles from foreign states without congressional consent.</p>
+    <p><strong>Due Process Clause</strong> &mdash; Fifth Amendment for the federal government, Fourteenth for the states. Fair procedures before deprivation of life, liberty, or property.</p>
+    <p><strong>Equal Protection Clause</strong> &mdash; Fourteenth Amendment. No state may deny any person equal protection of the laws.</p>
+    <p><strong>Necessary and Proper Clause</strong> &mdash; Article I, Section 8. Also called the Elastic Clause. The source of implied powers.</p>
+    <p><strong>First Amendment Clauses</strong> &mdash; establishment and free exercise for religion, plus speech, press, assembly, and petition.</p>
+    <div class="onexam"><span class="label">On the exam</span>Two pairs get confused constantly. Supremacy versus Necessary and Proper: one settles conflicts, the other grants power. Due process versus equal protection: one asks whether procedures were fair, the other asks whether similar people were treated differently.</div>
+  </div>
+</div>
+
+</main>
+
+<script>
+const PRINCIPLES = [
+  "Article I: The Legislative Branch",
+  "Article I: Powers and Limits",
+  "Article II: The Executive Branch",
+  "Article III: The Judicial Branch",
+  "Articles IV through VII",
+  "Types of Power",
+  "The Amendment Process",
+  "The Bill of Rights",
+  "The Reconstruction Amendments",
+  "Voting Amendments",
+  "Structural Amendments",
+  "Selective Incorporation",
+  "Safeguards and Limits on Rights",
+  "Citizenship and Voter Turnout",
+  "Federalists and Anti-Federalists",
+  "Clauses of the Constitution"
+];
+
+const BANK = [
+/* ---------- 1. Article I: The Legislative Branch (4) ---------- */
+{id:1,p:1,type:"recall",
+stem:"To serve in the House of Representatives, a person must be at least what age, and to serve in the Senate?",
+options:["21 for the House, 25 for the Senate","25 for the House, 30 for the Senate","30 for the House, 35 for the Senate","25 for the House, 35 for the Senate"],
+answer:1,
+why:["Neither chamber uses 21. That is a common distractor because of the old voting age.","Correct. House 25, Senate 30. The Senate's higher age reflects the framers' intent that it be the more stable chamber.","35 is the minimum age for President, not for either chamber of Congress.","35 belongs to the presidency. The Senate minimum is 30."]},
+
+{id:2,p:1,type:"recall",
+stem:"How long are the terms in each chamber of Congress?",
+options:["Two years in the House, six in the Senate","Four years in the House, six in the Senate","Two years in the House, four in the Senate","Six years in both chambers"],
+answer:0,
+why:["Correct. The House turns over every two years to track a changing population; the Senate's six-year terms provide continuity, with one third up every two years.","There is no four-year congressional term. Four years is the presidential term.","Senate terms are six years, not four.","Only the Senate serves six-year terms."]},
+
+{id:3,p:1,type:"interpret",
+stimulus:{text:"The House of Representatives shall chuse their Speaker and other Officers; and shall have the sole Power of Impeachment.",cite:"U.S. Constitution, Article I, Section 2"},
+stem:"Based on this text, which chamber brings impeachment charges?",
+options:["The Senate","The House of Representatives","Both chambers acting jointly","The Supreme Court"],
+answer:1,
+why:["The Senate holds the sole power to try impeachments, which is the next step, not the first one.","Correct. The House impeaches, meaning it brings the charges. Think of it as an indictment.","The two chambers have separate roles here, not a joint one.","The Chief Justice presides over a presidential impeachment trial, but the Court does not bring charges."]},
+
+{id:4,p:1,type:"apply",
+stem:"A state's population grows sharply after a census. Which of its congressional delegations can change in size as a result?",
+options:["Its Senate delegation only","Its House delegation only","Both its House and Senate delegations","Neither, because delegation sizes are fixed by the Constitution"],
+answer:1,
+why:["Every state gets exactly two senators regardless of population. That number never changes.","Correct. House seats are apportioned by population and reallocated after each census. Senate representation is equal and fixed at two.","The Senate side does not move with population.","House seats do change. The total is fixed at 435 by statute, but each state's share is reapportioned."]},
+
+/* ---------- 2. Article I: Powers and Limits (4) ---------- */
+{id:5,p:2,type:"interpret",
+stimulus:{text:"All Bills for raising Revenue shall originate in the House of Representatives; but the Senate may propose or concur with Amendments as on other Bills.",cite:"U.S. Constitution, Article I, Section 7"},
+stem:"This clause means that a bill to raise taxes must:",
+options:["Be introduced first in the House","Be introduced first in the Senate","Be introduced in both chambers simultaneously","Be proposed by the President"],
+answer:0,
+why:["Correct. This is the Origination Clause. Revenue bills start in the House, the chamber closest to the people who pay the taxes.","The Senate may amend a revenue bill but may not originate one.","The clause specifically requires the House to go first.","The President may propose a budget but cannot introduce legislation."]},
+
+{id:6,p:2,type:"recall",
+stem:"What vote is required in Congress to override a presidential veto?",
+options:["A simple majority in both chambers","Three-fifths of both chambers","Two-thirds of both chambers","Three-fourths of both chambers"],
+answer:2,
+why:["A simple majority passed the bill in the first place, so that cannot be enough to override.","Three-fifths is the Senate's cloture threshold, a rule of the chamber rather than a constitutional requirement.","Correct. Two-thirds of both the House and the Senate, under Article I, Section 7.","Three-fourths is the ratification threshold for constitutional amendments, not vetoes."]},
+
+{id:7,p:2,type:"interpret",
+stimulus:{text:"The Privilege of the Writ of Habeas Corpus shall not be suspended, unless when in Cases of Rebellion or Invasion the public Safety may require it.",cite:"U.S. Constitution, Article I, Section 9"},
+stem:"What does this provision establish?",
+options:["Habeas corpus can never be suspended","Habeas corpus may be suspended only in narrow emergencies","The President alone decides when to suspend habeas corpus","Habeas corpus applies only to citizens"],
+answer:1,
+why:["The clause plainly contemplates suspension, but only under stated conditions.","Correct. Rebellion or invasion, and only when public safety requires it. This is a limit written into the article that grants power.","The clause appears in Article I, which concerns Congress. Presidential suspension has been contested historically.","The text names no citizenship requirement."]},
+
+{id:8,p:2,type:"apply",
+stem:"Congress passes a law making an act criminal and applying it to conduct that occurred two years before the law was written. What is the constitutional problem?",
+options:["It is a bill of attainder","It is an ex post facto law","It violates the Commerce Clause","It violates the Full Faith and Credit Clause"],
+answer:1,
+why:["A bill of attainder punishes a specific named person or group by legislative act without a trial. This law is general.","Correct. An ex post facto law criminalizes conduct after the fact. Article I, Section 9 forbids it to Congress and Section 10 forbids it to the states.","The Commerce Clause is a grant of power, not the issue here.","Full faith and credit concerns how states treat each other's records and judgments."]},
+
+/* ---------- 3. Article II: The Executive Branch (4) ---------- */
+{id:9,p:3,type:"recall",
+stem:"What are the constitutional requirements to serve as President?",
+options:["At least 30 years old, a citizen for 9 years, resident for 14 years","At least 35 years old, a natural born citizen, resident for 14 years","At least 35 years old, a citizen for 9 years, resident for 7 years","At least 40 years old, a natural born citizen, resident for 10 years"],
+answer:1,
+why:["Age 30 and nine years of citizenship are the Senate requirements.","Correct. Thirty-five years old, natural born citizen, and fourteen years resident within the United States.","Nine years of citizenship is a Senate requirement, and seven years is a House requirement.","There is no age-40 requirement anywhere in the Constitution."]},
+
+{id:10,p:3,type:"interpret",
+stimulus:{text:"...he shall have Power, by and with the Advice and Consent of the Senate, to make Treaties, provided two thirds of the Senators present concur.",cite:"U.S. Constitution, Article II, Section 2"},
+stem:"This clause is an example of:",
+options:["Separation of powers only","Checks and balances, because the Senate limits a presidential power","Federalism, because states are involved","An enumerated power of Congress"],
+answer:1,
+why:["Separation of powers assigns treaty-making to the executive. The Senate's role is what makes this a check.","Correct. The President negotiates, but the treaty fails without a two-thirds Senate vote. One branch restrains another.","No state governments are involved in treaty ratification.","Treaty-making is an Article II power. The Senate's consent is a check on it, not a grant to Congress."]},
+
+{id:11,p:3,type:"interpret",
+stimulus:{text:"...he shall take Care that the Laws be faithfully executed.",cite:"U.S. Constitution, Article II, Section 3"},
+stem:"This clause describes the President's duty to:",
+options:["Write legislation","Interpret the meaning of statutes","Enforce laws passed by Congress","Appoint federal judges"],
+answer:2,
+why:["Writing legislation is Congress's job under Article I.","Interpreting statutes is the judiciary's job under Article III.","Correct. This is the Take Care Clause, the core statement of the executive function: carrying out the law.","Appointment is a separate power granted earlier in Article II."]},
+
+{id:12,p:3,type:"apply",
+stem:"A president is impeached by the House. What is required to remove that president from office?",
+options:["A simple majority in the Senate","Two-thirds of the Senate voting to convict","A ruling of the Supreme Court","Two-thirds of both chambers"],
+answer:1,
+why:["A simple majority impeaches in the House but does not convict in the Senate.","Correct. The Senate tries the case and conviction requires two-thirds. The Chief Justice presides when a president is tried.","The Court does not decide impeachments, though the Chief Justice presides over the trial.","The House has already acted by impeaching. Only the Senate votes on conviction."]},
+
+/* ---------- 4. Article III: The Judicial Branch (4) ---------- */
+{id:13,p:4,type:"interpret",
+stimulus:{text:"The Judges, both of the supreme and inferior Courts, shall hold their Offices during good Behaviour, and shall, at stated Times, receive for their Services, a Compensation, which shall not be diminished during their Continuance in Office.",cite:"U.S. Constitution, Article III, Section 1"},
+stem:"Why did the framers include these two protections?",
+options:["To make judges accountable to voters","To insulate judges from political pressure","To limit the number of federal judges","To give Congress control over the courts"],
+answer:1,
+why:["These provisions do the opposite. Federal judges are deliberately not elected.","Correct. Tenure during good behavior means effectively for life, and a salary that cannot be cut removes a lever the other branches could otherwise pull.","Nothing here addresses the number of judges.","Both provisions restrict what Congress can do to a sitting judge."]},
+
+{id:14,p:4,type:"recall",
+stem:"How many justices sit on the Supreme Court, and what sets that number?",
+options:["Nine, fixed by Article III","Nine, set by act of Congress","Twelve, fixed by Article III","A number chosen by the President"],
+answer:1,
+why:["Article III never states a number. That omission is itself a test question.","Correct. Nine today, set by the Judiciary Act of 1869. Congress has changed the number several times.","There have never been twelve, and the Constitution names no figure.","The President appoints justices but cannot set the size of the Court."]},
+
+{id:15,p:4,type:"interpret",
+stimulus:{text:"The judicial Power shall extend to all Cases, in Law and Equity, arising under this Constitution, the Laws of the United States, and Treaties made... In all Cases affecting Ambassadors, other public Ministers and Consuls, and those in which a State shall be Party, the supreme Court shall have original Jurisdiction. In all the other Cases before mentioned, the supreme Court shall have appellate Jurisdiction.",cite:"U.S. Constitution, Article III, Section 2"},
+stem:"Reading this text, which power of the federal courts is NOT stated anywhere in Article III?",
+options:["Original jurisdiction in cases affecting ambassadors","Appellate jurisdiction","Judicial review","Trial of cases arising under federal law"],
+answer:2,
+why:["Original jurisdiction in ambassador cases is named in Article III, Section 2.","Appellate jurisdiction is expressly granted in Article III, Section 2.","Correct. Judicial review is not in the constitutional text. The Court established it in Marbury v. Madison, 1803.","Cases arising under the Constitution and federal law are listed in Section 2."]},
+
+{id:16,p:4,type:"apply",
+stem:"A case is decided in a federal district court and the losing party wants it reviewed. Where does it go next?",
+options:["Directly to the Supreme Court","To a U.S. Court of Appeals","To the state supreme court","Back to the same district court"],
+answer:1,
+why:["The Supreme Court hears very few cases directly, and almost all its docket is appellate review of lower federal or state high courts.","Correct. The federal system runs district courts, then the courts of appeals, then the Supreme Court.","Federal cases do not move into state court systems on appeal.","A court does not review its own final judgment on appeal."]},
+
+/* ---------- 5. Articles IV through VII (4) ---------- */
+{id:17,p:5,type:"interpret",
+stimulus:{text:"Full Faith and Credit shall be given in each State to the public Acts, Records, and judicial Proceedings of every other State.",cite:"U.S. Constitution, Article IV, Section 1"},
+stem:"What does this clause require?",
+options:["States must honor other states' records and court judgments","States must adopt identical laws","The federal government must respect state law","States must admit new states by majority vote"],
+answer:0,
+why:["Correct. A judgment, marriage record, or adoption in one state is recognized in the others. Article IV.","States remain free to write different laws. The clause is about recognition, not uniformity.","This clause governs how states treat each other, not how the federal government treats them.","Admission of new states is elsewhere in Article IV, Section 3."]},
+
+{id:18,p:5,type:"recall",
+stem:"Which article contains the Supremacy Clause?",
+options:["Article IV","Article V","Article VI","Article VII"],
+answer:2,
+why:["Article IV concerns relations among the states.","Article V is the amendment process.","Correct. Article VI makes the Constitution and valid federal law the supreme law of the land. It also requires an oath and bars any religious test for office.","Article VII covers ratification of the Constitution itself."]},
+
+{id:19,p:5,type:"interpret",
+stimulus:{text:"The Ratification of the Conventions of nine States, shall be sufficient for the Establishment of this Constitution between the States so ratifying the Same.",cite:"U.S. Constitution, Article VII"},
+stem:"What did this provision establish?",
+options:["That all thirteen states had to approve the Constitution","That nine of thirteen states were enough to put it into effect","That Congress would ratify the Constitution","That state legislatures, not conventions, would decide"],
+answer:1,
+why:["Unanimity was the rule under the Articles of Confederation, and it is exactly what the framers abandoned here.","Correct. Nine of thirteen. New Hampshire was the ninth, in June 1788.","Ratification went to the states, not to the existing Congress.","The text specifies conventions, chosen deliberately to route around state legislatures."]},
+
+{id:20,p:5,type:"recall",
+stem:"Article VI requires an oath to support the Constitution and also states that:",
+options:["No religious test shall ever be required for public office","Only Christians may hold federal office","Officeholders must swear on a Bible","States may set their own religious requirements"],
+answer:0,
+why:["Correct. The No Religious Test Clause. It appears in the original document, four years before the First Amendment.","The Constitution imposes no such requirement, and Article VI forbids one.","No form of oath or religious object is specified; the Constitution allows an affirmation instead.","Article VI binds state officials as well."]},
+
+/* ---------- 6. Types of Power (3) ---------- */
+{id:21,p:6,type:"recall",
+stem:"Powers specifically listed in the Constitution as belonging to the federal government are called:",
+options:["Implied powers","Reserved powers","Enumerated or delegated powers","Concurrent powers"],
+answer:2,
+why:["Implied powers are not listed; they are drawn from the Necessary and Proper Clause.","Reserved powers belong to the states under the Tenth Amendment.","Correct. Also called expressed or delegated powers. Most are in Article I, Section 8.","Concurrent powers are shared by both levels of government."]},
+
+{id:22,p:6,type:"interpret",
+stimulus:{text:"To make all Laws which shall be necessary and proper for carrying into Execution the foregoing Powers...",cite:"U.S. Constitution, Article I, Section 8"},
+stem:"This clause is the source of which category of federal power?",
+options:["Enumerated powers","Implied powers","Reserved powers","Concurrent powers"],
+answer:1,
+why:["The enumerated powers are the ones this clause refers to as \u201Cthe foregoing Powers.\u201D It does not create them.","Correct. Also called the Elastic Clause. It supports powers not listed but needed to carry out those that are. Upheld in McCulloch v. Maryland, 1819.","Reserved powers come from the Tenth Amendment and belong to the states.","Concurrent powers are those both levels happen to hold; this clause does not create them."]},
+
+{id:23,p:6,type:"interpret",
+stimulus:{text:"A state establishes its own court system and levies its own income tax. The federal government also runs courts and levies an income tax.",cite:"Scenario"},
+stem:"How are these two powers best classified?",
+options:["Both are reserved powers","Both are concurrent powers","Establishing courts is concurrent; taxing is reserved","Both are enumerated federal powers"],
+answer:1,
+why:["Reserved powers belong to states alone. Both levels of government do these two things.","Correct. Taxing and establishing courts are exercised by both the federal and state governments, which is the definition of concurrent.","Both are concurrent. The federal government also runs courts and levies income tax.","These are not exclusively federal."]},
+
+/* ---------- 7. The Amendment Process (4) ---------- */
+{id:24,p:7,type:"recall",
+stem:"Under Article V, what fractions are required to propose and then ratify an amendment?",
+options:["Two-thirds to propose, three-fourths to ratify","Three-fourths to propose, two-thirds to ratify","A majority to propose, two-thirds to ratify","Two-thirds to propose, a majority to ratify"],
+answer:0,
+why:["Correct. Two-thirds of both houses of Congress to propose; three-fourths of the states to ratify. Remember it as two-thirds then three-fourths.","The order is reversed. Proposing is the easier threshold.","A simple majority is never enough to propose an amendment.","Ratification requires three-fourths of the states, not a majority."]},
+
+{id:25,p:7,type:"recall",
+stem:"Besides a vote of Congress, what is the other route by which an amendment may be proposed?",
+options:["A national referendum","A convention called on the application of two-thirds of state legislatures","A ruling of the Supreme Court","An executive order"],
+answer:1,
+why:["The Constitution provides for no national referendum on anything.","Correct. This second route exists in Article V but has never been used to propose an amendment.","Courts interpret the Constitution; they do not amend it.","No amendment can originate with the President."]},
+
+{id:26,p:7,type:"interpret",
+stimulus:{text:"Only 27 amendments have been ratified since 1789, and 10 of those arrived together in 1791.",cite:"Scenario"},
+stem:"What does this pattern best illustrate about the amendment process?",
+options:["That Americans rarely disagree about the Constitution","That the thresholds were set deliberately high","That Congress rarely proposes amendments","That the Supreme Court blocks most amendments"],
+answer:1,
+why:["Amendments have been proposed constantly. Disagreement is not the limiting factor.","Correct. The framers wanted a document that could change but not on a passing majority. Seventeen amendments in more than two centuries is the result.","Thousands of amendments have been proposed in Congress. Very few clear both thresholds.","The Court plays no role in the amendment process."]},
+
+{id:27,p:7,type:"apply",
+stem:"An amendment passes both chambers of Congress with the required vote. Thirty-two states then ratify it. What is its status?",
+options:["It is part of the Constitution","It is not yet ratified, because 38 states are required","It takes effect in only those 32 states","It goes to the President for signature"],
+answer:1,
+why:["Congressional passage is only the proposal stage.","Correct. Three-fourths of fifty states is 38. At 32 the amendment has not been ratified.","Amendments never apply to some states and not others.","The President has no formal role in the amendment process."]},
+
+/* ---------- 8. The Bill of Rights (5) ---------- */
+{id:28,p:8,type:"recall",
+stem:"Which amendment protects against unreasonable searches and seizures?",
+options:["The Third","The Fourth","The Fifth","The Sixth"],
+answer:1,
+why:["The Third Amendment bars the quartering of troops in private homes.","Correct. The Fourth Amendment, which also requires warrants to be based on probable cause.","The Fifth covers grand juries, double jeopardy, self-incrimination, due process, and takings.","The Sixth covers criminal trial rights such as counsel and confronting witnesses."]},
+
+{id:29,p:8,type:"interpret",
+stimulus:{text:"...nor shall any person be subject for the same offence to be twice put in jeopardy of life or limb; nor shall be compelled in any criminal case to be a witness against himself...",cite:"U.S. Constitution, Amendment V"},
+stem:"Which two protections does this passage state?",
+options:["Double jeopardy and self-incrimination","Speedy trial and right to counsel","Search warrants and probable cause","Excessive bail and cruel punishment"],
+answer:0,
+why:["Correct. You cannot be tried twice for the same offense, and you cannot be forced to testify against yourself. Both are Fifth Amendment protections.","Speedy trial and counsel are Sixth Amendment protections.","Warrants and probable cause are Fourth Amendment.","Bail and punishment are Eighth Amendment."]},
+
+{id:30,p:8,type:"interpret",
+stimulus:{text:"The enumeration in the Constitution, of certain rights, shall not be construed to deny or disparage others retained by the people.",cite:"U.S. Constitution, Amendment IX"},
+stem:"This amendment answers which Federalist objection to a bill of rights?",
+options:["That it would make the document too long","That listing some rights implies unlisted ones are unprotected","That states should protect rights instead","That it would weaken the federal government"],
+answer:1,
+why:["Length was never the argument.","Correct. Hamilton warned that a list could be read as complete. The Ninth Amendment was written to close that gap.","Federalists wanted a stronger national government, not to delegate rights protection to states.","A bill of rights limits federal power, but that was not the specific objection this amendment addresses."]},
+
+{id:31,p:8,type:"recall",
+stem:"Which amendment guarantees a defendant the right to counsel and to confront the witnesses against them?",
+options:["The Fourth","The Fifth","The Sixth","The Eighth"],
+answer:2,
+why:["The Fourth concerns searches and seizures.","The Fifth covers due process and self-incrimination but not trial mechanics like counsel.","Correct. The Sixth Amendment: speedy public trial, impartial jury, notice of charges, confrontation of witnesses, and assistance of counsel.","The Eighth addresses bail, fines, and punishment."]},
+
+{id:32,p:8,type:"apply",
+stem:"Police enter a home without a warrant, without consent, and without any emergency, then seize a laptop. Which amendment is most directly implicated?",
+options:["The First","The Fourth","The Sixth","The Tenth"],
+answer:1,
+why:["The First covers expression and religion, neither of which is at issue.","Correct. A warrantless, non-consensual, non-emergency entry and seizure is the classic Fourth Amendment problem.","The Sixth applies once criminal proceedings are underway, not to the search itself.","The Tenth concerns the division of power between federal and state governments."]},
+
+/* ---------- 9. The Reconstruction Amendments (3) ---------- */
+{id:33,p:9,type:"recall",
+stem:"What do the Thirteenth, Fourteenth, and Fifteenth Amendments accomplish, in order?",
+options:["Abolish slavery; guarantee citizenship and equal protection; protect voting regardless of race","Protect voting; abolish slavery; guarantee citizenship","Guarantee citizenship; protect voting; abolish slavery","Abolish slavery; protect voting; guarantee equal protection"],
+answer:0,
+why:["Correct. Thirteenth 1865, Fourteenth 1868, Fifteenth 1870. Learn them as a sequence.","The order is scrambled. Abolition came first.","Citizenship came second, in the Fourteenth.","The Fifteenth is about voting and comes last, after the Fourteenth."]},
+
+{id:34,p:9,type:"interpret",
+stimulus:{text:"All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States and of the State wherein they reside.",cite:"U.S. Constitution, Amendment XIV, Section 1"},
+stem:"This sentence establishes:",
+options:["Birthright and naturalized citizenship","The right to vote","Equal protection of the laws","Freedom from involuntary servitude"],
+answer:0,
+why:["Correct. This is the Citizenship Clause. It overturned Dred Scott v. Sandford, 1857.","Voting is addressed by the Fifteenth, Nineteenth, Twenty-fourth, and Twenty-sixth Amendments.","Equal protection appears later in the same section, in a different sentence.","That is the Thirteenth Amendment."]},
+
+{id:35,p:9,type:"apply",
+stem:"A state passes a law in 1900 requiring voters to pass a literacy test administered at the registrar's discretion, which is applied strictly to Black applicants and leniently to white applicants. Which amendment does this most directly violate?",
+options:["The Thirteenth","The Fourteenth only","The Fifteenth","The Nineteenth"],
+answer:2,
+why:["The Thirteenth abolished slavery and involuntary servitude, which is not what this law does.","Equal protection is implicated, but the amendment aimed squarely at racially discriminatory voting is the Fifteenth.","Correct. The Fifteenth bars denial or abridgment of the vote on account of race or color, including through discriminatory administration.","The Nineteenth concerns sex, not race, and was not ratified until 1920."]},
+
+/* ---------- 10. Voting Amendments (4) ---------- */
+{id:36,p:10,type:"recall",
+stem:"Which amendment lowered the voting age to eighteen?",
+options:["The Twenty-third","The Twenty-fourth","The Twenty-sixth","The Twenty-seventh"],
+answer:2,
+why:["The Twenty-third gave the District of Columbia electors in presidential elections.","The Twenty-fourth abolished poll taxes in federal elections.","Correct. The Twenty-sixth Amendment, 1971, ratified faster than any other.","The Twenty-seventh governs when congressional pay changes take effect."]},
+
+{id:37,p:10,type:"interpret",
+stimulus:{text:"The right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of sex.",cite:"U.S. Constitution, Amendment XIX"},
+stem:"When was this ratified, and what did it do?",
+options:["1870, protecting the vote regardless of race","1913, providing for direct election of senators","1920, protecting the vote regardless of sex","1964, abolishing the poll tax"],
+answer:2,
+why:["That describes the Fifteenth Amendment.","That describes the Seventeenth Amendment.","Correct. 1920. Several western states and territories had already extended the vote; Wyoming Territory was first, in 1869.","That describes the Twenty-fourth Amendment."]},
+
+{id:38,p:10,type:"recall",
+stem:"The Seventeenth Amendment changed the selection of senators from:",
+options:["State legislatures to the voters of each state","The voters to state legislatures","The President to the Senate","Governors to state conventions"],
+answer:0,
+why:["Correct. Before 1913, state legislatures chose senators. The Seventeenth moved it to direct popular election.","That reverses the change. It moved toward more direct democracy, not less.","The President has never selected senators.","Conventions ratify amendments; they have never chosen senators."]},
+
+{id:39,p:10,type:"interpret",
+stimulus:{text:"The right of citizens of the United States to vote shall not be denied or abridged... on account of race, color, or previous condition of servitude. ...on account of sex. ...by reason of failure to pay any poll tax or other tax. ...on account of age, for citizens eighteen years of age or older.",cite:"Amendments XV, XIX, XXIV, and XXVI, in sequence"},
+stem:"What do these four amendments have in common?",
+options:["They all expand the electorate by removing a specific barrier to voting","They all restrict the powers of the President","They all concern criminal procedure","They all address the structure of Congress"],
+answer:0,
+why:["Correct. The Fifteenth removes race, the Nineteenth sex, the Twenty-fourth the poll tax, and the Twenty-sixth age above eighteen. Each strikes down a specific barrier rather than granting a general right.","None of these concerns executive power.","Criminal procedure is covered by amendments four through eight.","None of the four changes congressional structure."]},
+
+/* ---------- 11. Structural Amendments (3) ---------- */
+{id:40,p:11,type:"recall",
+stem:"Which pair of amendments established and then repealed Prohibition?",
+options:["The Sixteenth and the Twentieth","The Eighteenth and the Twenty-first","The Seventeenth and the Twenty-second","The Nineteenth and the Twenty-third"],
+answer:1,
+why:["The Sixteenth authorized the income tax; the Twentieth moved inauguration dates.","Correct. The Eighteenth, 1919, established Prohibition; the Twenty-first, 1933, repealed it. The Twenty-first is the only amendment ratified by state conventions rather than legislatures.","The Seventeenth is direct election of senators; the Twenty-second is presidential term limits.","Neither of these concerns alcohol."]},
+
+{id:41,p:11,type:"recall",
+stem:"What does the Twenty-fifth Amendment address?",
+options:["Presidential term limits","Presidential succession and disability","Congressional pay","Voting age"],
+answer:1,
+why:["Term limits are the Twenty-second Amendment.","Correct. It handles what happens when a president dies, resigns, or is unable to serve, and provides for filling a vice-presidential vacancy.","Congressional pay is the Twenty-seventh Amendment.","Voting age is the Twenty-sixth Amendment."]},
+
+{id:42,p:11,type:"interpret",
+stimulus:{text:"No law, varying the compensation for the services of the Senators and Representatives, shall take effect, until an election of Representatives shall have intervened.",cite:"U.S. Constitution, Amendment XXVII"},
+stem:"What is the practical effect of this amendment?",
+options:["Congress may never raise its own pay","A congressional pay change cannot take effect until after the next House election","Only the President may set congressional salaries","Congressional pay is fixed permanently at its 1789 level"],
+answer:1,
+why:["Congress may change its pay. The amendment governs timing, not authority.","Correct. Voters get a chance to respond before the raise applies. Proposed in 1789 and not ratified until 1992, the longest gap of any amendment.","Congress sets its own compensation by statute.","The amendment sets no dollar figure."]},
+
+/* ---------- 12. Selective Incorporation (3) ---------- */
+{id:43,p:12,type:"recall",
+stem:"Selective incorporation is the process by which:",
+options:["States voluntarily adopt federal statutes","Bill of Rights protections have been applied to state governments through the Fourteenth Amendment","Congress admits new states to the Union","Territories become incorporated into the United States"],
+answer:1,
+why:["Nothing about incorporation is voluntary for the states.","Correct. Case by case, the Supreme Court has applied most of the first ten amendments to state and local government through the Fourteenth Amendment's Due Process Clause.","Admission of states is governed by Article IV, Section 3.","Territorial incorporation is a separate doctrine with a similar name."]},
+
+{id:44,p:12,type:"interpret",
+stimulus:{text:"Before the Fourteenth Amendment, a person whose free speech was restricted by a city ordinance had no federal constitutional remedy, because the Bill of Rights restrained only the national government.",cite:"Scenario"},
+stem:"What changed this?",
+options:["The Tenth Amendment","Selective incorporation through the Fourteenth Amendment","The Supremacy Clause","The Commerce Clause"],
+answer:1,
+why:["The Tenth Amendment reserves powers to the states; it does not extend rights against them.","Correct. Incorporation is precisely why a First Amendment claim can now be brought against a city or a state.","The Supremacy Clause resolves conflicts between federal and state law; it does not apply rights.","The Commerce Clause is a grant of congressional power."]},
+
+{id:45,p:12,type:"apply",
+stem:"A city police department conducts a search that would clearly violate the Fourth Amendment if the federal government did it. Can the person raise a federal constitutional claim?",
+options:["No, because the Bill of Rights applies only to the federal government","Yes, because the Fourth Amendment has been incorporated against the states","Only if the state constitution contains the same protection","Only if Congress passes a statute allowing it"],
+answer:1,
+why:["That was true before incorporation. It is no longer the rule.","Correct. Through the Fourteenth Amendment, the Fourth Amendment binds state and local police as well.","A state constitution may add protection, but the federal claim stands on its own.","No statute is needed; the constitutional protection applies directly."]},
+
+/* ---------- 13. Safeguards and Limits on Rights (3) ---------- */
+{id:46,p:13,type:"recall",
+stem:"Which statement about constitutional rights is accurate?",
+options:["Rights in the Bill of Rights are absolute and can never be limited","Rights may be limited when the government has a sufficiently strong justification","Only the First Amendment allows any limits","Rights may be limited only during declared wars"],
+answer:1,
+why:["No constitutional right has ever been treated as absolute.","Correct. Courts weigh the right against the government's interest. Neutral time, place, and manner rules are the standard example of a permissible limit.","Limits apply across the Bill of Rights, not just the First Amendment.","Limits are not confined to wartime."]},
+
+{id:47,p:13,type:"interpret",
+stimulus:{text:"A city requires a permit for demonstrations in a public park, sets hours of 8 a.m. to 10 p.m., and issues permits to any group that applies, regardless of what the group intends to say.",cite:"Scenario"},
+stem:"Why is this rule likely constitutional?",
+options:["Because assembly is not a protected right","Because it is a neutral time, place, and manner restriction","Because cities have unlimited authority over public parks","Because permits eliminate the need for constitutional review"],
+answer:1,
+why:["Assembly is expressly protected by the First Amendment.","Correct. It regulates when and where without regard to the message, and applies to everyone equally.","City authority over public spaces is real but bounded by the First Amendment.","A permit scheme is reviewable and can be struck down if it is not neutral."]},
+
+{id:48,p:13,type:"apply",
+stem:"A public school prohibits students from wearing armbands protesting a war, but permits other political symbols. What makes this different from a permissible restriction?",
+options:["Schools may never regulate student expression","The rule targets a particular message rather than applying neutrally","Students have no constitutional rights at school","Only Congress may regulate school speech"],
+answer:1,
+why:["Schools can regulate expression that substantially disrupts the educational environment.","Correct. Singling out one viewpoint while allowing others is what moves this from a neutral regulation to a viewpoint-based one.","Students retain constitutional rights in school, though those rights are applied in the school context.","School policy is a matter of state and local authority, not congressional regulation."]},
+
+/* ---------- 14. Citizenship and Voter Turnout (3) ---------- */
+{id:49,p:14,type:"recall",
+stem:"Which body has constitutional authority over the rules of naturalization?",
+options:["The President","Congress","The Supreme Court","The individual states"],
+answer:1,
+why:["The President enforces immigration law but does not write naturalization rules.","Correct. Article I, Section 8 grants Congress power to establish a uniform rule of naturalization.","The Court interprets those laws rather than writing them.","A uniform national rule is exactly what the Constitution requires, replacing varying state practices."]},
+
+{id:50,p:14,type:"interpret",
+stimulus:{text:"Turnout in United States presidential elections consistently runs well above turnout in midterm and local elections.",cite:"Scenario"},
+stem:"This pattern is best explained by which factor affecting voter turnout?",
+options:["The type and visibility of the election","Constitutional restrictions on midterm voting","The Electoral College","Term limits on members of Congress"],
+answer:0,
+why:["Correct. Election type is one of the standard turnout factors, along with age, education, income, registration rules, and how competitive a race is.","No constitutional provision restricts midterm voting.","The Electoral College applies only to presidential elections and does not explain the comparison.","Members of Congress are not subject to term limits."]},
+
+{id:51,p:14,type:"apply",
+stem:"A state moves its local elections to coincide with presidential elections. What effect on local turnout would you predict, and why?",
+options:["A decrease, because ballots become longer","An increase, because voters already coming out for the presidential race also vote locally","No change, because turnout is fixed by law","An increase, because the Constitution requires consolidated elections"],
+answer:1,
+why:["Ballot length has some effect, but it is far outweighed by the number of voters showing up.","Correct. This is a well-documented turnout effect and a direct application of the election-type factor.","Turnout is behavioral, not set by statute.","The Constitution requires no such consolidation; states choose their own election calendars."]},
+
+/* ---------- 15. Federalists and Anti-Federalists (4) ---------- */
+{id:52,p:15,type:"recall",
+stem:"What was the central Anti-Federalist objection to the proposed Constitution?",
+options:["It gave too much power to the states","It created a national government too strong and too distant, with no bill of rights","It abolished the presidency","It required unanimous ratification"],
+answer:1,
+why:["Anti-Federalists wanted more power left with the states, not less.","Correct. They feared a distant central government and made a bill of rights their condition for support.","The Anti-Federalists worried the presidency was too strong, not that it was missing.","Article VII deliberately required only nine of thirteen states."]},
+
+{id:53,p:15,type:"recall",
+stem:"Who wrote the Federalist Papers, and under what name?",
+options:["Jefferson, Adams, and Franklin, as \u201CCato\u201D","Hamilton, Madison, and Jay, as \u201CPublius\u201D","Washington and Madison, as \u201CBrutus\u201D","Hamilton alone, under his own name"],
+answer:1,
+why:["Jefferson was in France during ratification and wrote none of them. \u201CCato\u201D was an Anti-Federalist pen name.","Correct. Alexander Hamilton, James Madison, and John Jay, writing as Publius in 1787 and 1788.","\u201CBrutus\u201D was an Anti-Federalist writer opposing ratification.","All three authors contributed, and all wrote pseudonymously."]},
+
+{id:54,p:15,type:"interpret",
+stimulus:{text:"The writer argues that a free republic cannot succeed across a territory of such immense extent, because the interests and circumstances of the people will be too varied to be represented by a single distant government.",cite:"Paraphrase of Brutus No. 1, 1787"},
+stem:"This argument is characteristic of which group?",
+options:["The Federalists","The Anti-Federalists","The delegates who wrote the Virginia Plan","Supporters of the Supremacy Clause"],
+answer:1,
+why:["Madison argued the opposite in Federalist No. 10, that a large republic controls faction better than a small one.","Correct. Distance, scale, and the loss of genuine representation were core Anti-Federalist concerns.","The Virginia Plan proposed a stronger national government.","The Supremacy Clause is a Federalist feature of the document."]},
+
+{id:55,p:15,type:"apply",
+stem:"The Bill of Rights was added in 1791, four years after the Constitution was signed. What best explains why?",
+options:["The framers forgot to include rights in 1787","Anti-Federalists made a bill of rights the condition of their support for ratification","The Supreme Court ordered Congress to add one","States refused to send delegates until rights were added"],
+answer:1,
+why:["The omission was deliberate and defended at length by Hamilton in Federalist No. 84.","Correct. Ratification was close in several states and turned on the promise of amendments. Madison drafted them in the First Congress.","The Supreme Court did not yet exist in 1787 and has no such power.","Delegates attended in 1787. Rhode Island alone stayed away, for reasons unrelated to a bill of rights."]},
+
+/* ---------- 16. Clauses of the Constitution (5) ---------- */
+{id:56,p:16,type:"interpret",
+stimulus:{text:"This Constitution, and the Laws of the United States which shall be made in Pursuance thereof... shall be the supreme Law of the Land.",cite:"U.S. Constitution, Article VI"},
+stem:"Which clause is this, and what does it do?",
+options:["The Necessary and Proper Clause, granting implied powers","The Supremacy Clause, resolving conflicts in favor of valid federal law","The Full Faith and Credit Clause, governing state records","The Commerce Clause, granting regulatory power"],
+answer:1,
+why:["The Necessary and Proper Clause is in Article I, Section 8.","Correct. When valid federal law and state law conflict directly, federal law prevails.","Full faith and credit is Article IV, Section 1.","The Commerce Clause is Article I, Section 8."]},
+
+{id:57,p:16,type:"recall",
+stem:"The Commerce Clause gives Congress power to regulate trade:",
+options:["Only within individual states","With foreign nations, among the states, and with Indian tribes","Only between the United States and other countries","Only in territories and the District of Columbia"],
+answer:1,
+why:["Purely internal state commerce is traditionally a state matter.","Correct. Article I, Section 8. This clause has been a major source of federal authority, and it supported the Civil Rights Act of 1964.","Foreign trade is only one of the three categories named.","Territories are governed under a separate clause in Article IV."]},
+
+{id:58,p:16,type:"recall",
+stem:"The Emoluments Clause bars federal officeholders from:",
+options:["Holding two federal offices at once","Accepting gifts, payments, or titles from foreign states without the consent of Congress","Earning income while in office","Serving more than two terms"],
+answer:1,
+why:["A separate incompatibility provision addresses holding two offices.","Correct. Article I, Section 9. The concern was foreign influence over American officials.","Officeholders may hold private assets; the clause targets foreign sources specifically.","Term limits come from the Twenty-second Amendment."]},
+
+{id:59,p:16,type:"interpret",
+stimulus:{text:"A state law and a valid federal statute impose directly contradictory requirements on the same activity, and compliance with both is impossible.",cite:"Scenario"},
+stem:"Which clause resolves this, and how?",
+options:["The Necessary and Proper Clause; the state law survives","The Supremacy Clause; the federal statute prevails","The Tenth Amendment; the state law prevails","The Equal Protection Clause; both are struck down"],
+answer:1,
+why:["The Necessary and Proper Clause grants power to Congress; it does not settle conflicts, and the state does not prevail.","Correct. Article VI makes valid federal law supreme when a genuine conflict exists.","The Tenth Amendment protects reserved powers but does not override valid federal law in a direct conflict.","Equal protection concerns discriminatory treatment, which is not the issue here."]},
+
+{id:60,p:16,type:"apply",
+stem:"A state refuses to recognize an adoption lawfully finalized in another state. Which clause does this most directly implicate?",
+options:["The Commerce Clause","The Full Faith and Credit Clause","The Necessary and Proper Clause","The Establishment Clause"],
+answer:1,
+why:["No regulation of trade is involved.","Correct. Article IV, Section 1 requires each state to honor the public acts, records, and judicial proceedings of the others.","That clause concerns the scope of congressional power.","The Establishment Clause concerns government and religion."]}
+];
+</script>
+<section id="quiz" class="wrap" aria-labelledby="quizhead">
+  <h2 id="quizhead">Practice Questions</h2>
+  <p>Sixty questions written against the state's list of requirements for this competency. Each one explains why the correct answer is correct and why each incorrect answer is incorrect. Read the explanations even when you answer correctly.</p>
+  <p>The set shuffles each time you start, missed questions reappear later in the run, and your progress is saved on this device.</p>
+
+  <div id="start" class="panel">
+    <p id="startmsg" style="margin:0">Ready to begin.</p>
+    <div class="btnrow">
+      <button class="btn" id="btnStart" type="button">Start</button>
+      <button class="btn ghost" id="btnResume" type="button" hidden>Resume</button>
+    </div>
+  </div>
+
+  <div id="card" class="panel" hidden>
+    <div class="bar" aria-hidden="true"><span id="barfill"></span></div>
+    <p class="qmeta">
+      <span id="counter">Item 1 of 60</span>
+      <span id="ptag"></span>
+      <span class="type" id="ttag"></span>
+    </p>
+    <div id="stimwrap"></div>
+    <p class="stem" id="stem"></p>
+    <ul class="opts" id="opts" aria-label="Answer options"></ul>
+    <div id="feedback"></div>
+    <div class="btnrow">
+      <button class="btn" id="btnCheck" type="button" disabled>Check answer</button>
+      <button class="btn" id="btnNext" type="button" hidden>Next question</button>
+      <button class="btn ghost" id="btnStop" type="button">Stop and see results</button>
+    </div>
+    <p class="hint">Keyboard: press 1 to 4 to select an answer, Enter to check it, Enter again to continue.</p>
+  </div>
+
+  <div id="live" class="vh" role="status" aria-live="polite"></div>
+
+  <div id="ledger" class="panel" hidden>
+    <h3 id="ledgerhead">Results by topic</h3>
+    <p id="ledgersum"></p>
+    <table>
+      <caption>Correct answers out of questions attempted, by topic. Rows marked in red are below 60% and are where to focus next.</caption>
+      <thead><tr><th class="n" scope="col">#</th><th scope="col">Principle</th><th class="n" scope="col">Score</th></tr></thead>
+      <tbody id="ledgerbody"></tbody>
+    </table>
+    <div class="btnrow">
+      <button class="btn" id="btnRetryWrong" type="button" hidden>Retry missed questions</button>
+      <button class="btn ghost" id="btnContinue" type="button" hidden>Keep going</button>
+      <button class="btn ghost" id="btnReset" type="button">Clear progress</button>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap">
+  <h2 id="sources">Sources</h2>
+  <ol>
+    <li>Florida Department of Education, Office of Assessment. Supplemental Guide for the Florida Civic Literacy Examination (FCLE). Tallahassee, FL: Florida Department of Education; March 31, 2022.</li>
+    <li>Civic Literacy Competency, Fla Admin Code R 6A-10.02413.</li>
+    <li>Postsecondary Civic Literacy, Fla Stat &sect;1007.25 (2024).</li>
+    <li>US Const, preamble, arts I-VII, amends I-XXVII.</li>
+    <li>Hamilton A, Madison J, Jay J. The Federalist Papers. New York, NY: J and A McLean; 1788.</li>
+    <li>Brutus. Essay No. 1. New York Journal. October 18, 1787.</li>
+    <li>Marbury v Madison, 5 US 137 (1803).</li>
+    <li>McCulloch v Maryland, 17 US 316 (1819).</li>
+    <li>Judiciary Act of 1869, 16 Stat 44.</li>
+  </ol>
+  <p>Prepared by {[PRESENTER FULL NAME NEEDED]}, {[TITLE / DEPARTMENT NEEDED]}, Palm Beach State College. Second in a four-part series. Based in part on material shared by Professor {[SCIONTI FIRST NAME NEEDED]} Scionti. Any errors are mine.</p>
+  <p>Released under a <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 licence</a>. You are free to reuse and adapt it with attribution.</p>
+  <p>This guide is a study aid. It is not published by, endorsed by, or affiliated with the Florida Department of Education, and it does not reproduce examination content.</p>
+  <p>Model used for research, drafting, editing, and verification: Claude Opus 5.</p>
+</footer>
+
+<script>
+/* ---------- bank injected above ---------- */
+(function(){
+"use strict";
+
+var KEY = "fcle-c2-v1";
+var LETTERS = ["A","B","C","D"];
+var TYPE_LABEL = {recall:"Recall", interpret:"Interpret a source", apply:"Apply the principle"};
+
+var el = function(id){ return document.getElementById(id); };
+var state = null;
+var current = null;   /* shuffled view of the active question */
+var picked = -1;
+var revealed = false;
+
+/* ---------- storage, best effort ---------- */
+function save(){
+  try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e){ /* private mode: session only */ }
+}
+function load(){
+  try {
+    var raw = localStorage.getItem(KEY);
+    if(!raw) return null;
+    var s = JSON.parse(raw);
+    if(!s || !s.order || !s.order.length) return null;
+    return s;
+  } catch(e){ return null; }
+}
+function clearSaved(){ try { localStorage.removeItem(KEY); } catch(e){} }
+
+/* ---------- shuffling and interleaving ---------- */
+function shuffle(a){
+  for(var i=a.length-1;i>0;i--){
+    var j = Math.floor(Math.random()*(i+1));
+    var t=a[i]; a[i]=a[j]; a[j]=t;
+  }
+  return a;
+}
+
+/* Build an order that never places two questions from the same principle
+   back to back, and avoids long runs of the same item type. */
+function buildOrder(pool){
+  var groups = {};
+  pool.forEach(function(q){ (groups[q.p] = groups[q.p] || []).push(q.id); });
+  Object.keys(groups).forEach(function(k){ shuffle(groups[k]); });
+
+  var order = [];
+  var keys = Object.keys(groups);
+  while(true){
+    var live = keys.filter(function(k){ return groups[k].length; });
+    if(!live.length) break;
+    shuffle(live);
+    live.forEach(function(k){ order.push(groups[k].shift()); });
+  }
+  /* repair pass: no adjacent same principle */
+  var by = {};
+  pool.forEach(function(q){ by[q.id]=q; });
+  for(var i=1;i<order.length;i++){
+    if(by[order[i]].p === by[order[i-1]].p){
+      for(var j=i+1;j<order.length;j++){
+        if(by[order[j]].p !== by[order[i-1]].p &&
+           (i+1>=order.length || by[order[j]].p !== by[order[i+1]].p)){
+          var t=order[i]; order[i]=order[j]; order[j]=t; break;
+        }
+      }
+    }
+  }
+  return order;
+}
+
+function freshState(ids){
+  return { order: buildOrder(ids ? BANK.filter(function(q){return ids.indexOf(q.id)>-1;}) : BANK),
+           idx: 0, results: {}, seen: 0 };
+}
+
+/* ---------- rendering ---------- */
+function questionById(id){
+  for(var i=0;i<BANK.length;i++){ if(BANK[i].id===id) return BANK[i]; }
+  return null;
+}
+
+function shuffleOptions(q){
+  var pairs = q.options.map(function(text,i){ return {text:text, why:q.why[i], right:(i===q.answer)}; });
+  shuffle(pairs);
+  var answer = 0;
+  pairs.forEach(function(p,i){ if(p.right) answer = i; });
+  return {q:q, pairs:pairs, answer:answer};
+}
+
+function render(){
+  var id = state.order[state.idx];
+  var q = questionById(id);
+  if(!q){ finish(); return; }
+  current = shuffleOptions(q);
+  picked = -1; revealed = false;
+
+  el("counter").textContent = "Item " + (state.idx+1) + " of " + state.order.length;
+  el("ptag").textContent = PRINCIPLES[q.p-1];
+  el("ttag").textContent = TYPE_LABEL[q.type];
+  el("barfill").style.width = Math.round((state.idx/state.order.length)*100) + "%";
+
+  el("stimwrap").innerHTML = "";
+  if(q.stimulus){
+    var d = document.createElement("div");
+    d.className = "stim";
+    var p = document.createElement("p");
+    p.style.margin = "0";
+    p.textContent = "\u201C" + q.stimulus.text + "\u201D";
+    var c = document.createElement("cite");
+    c.textContent = q.stimulus.cite;
+    d.appendChild(p); d.appendChild(c);
+    el("stimwrap").appendChild(d);
+  }
+  el("stem").textContent = q.stem;
+
+  var list = el("opts");
+  list.innerHTML = "";
+  current.pairs.forEach(function(pair, i){
+    var li = document.createElement("li");
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "opt";
+    b.setAttribute("aria-pressed","false");
+    b.innerHTML = '<span class="key" aria-hidden="true">' + LETTERS[i] + '</span>';
+    var span = document.createElement("span");
+    span.textContent = pair.text;
+    b.appendChild(span);
+    b.addEventListener("click", function(){ choose(i); });
+    li.appendChild(b);
+    list.appendChild(li);
+  });
+
+  el("feedback").innerHTML = "";
+  el("btnCheck").hidden = false;
+  el("btnCheck").disabled = true;
+  el("btnNext").hidden = true;
+  el("card").hidden = false;
+  el("ledger").hidden = true;
+  el("start").hidden = true;
+}
+
+function choose(i){
+  if(revealed) return;
+  picked = i;
+  var buttons = el("opts").querySelectorAll(".opt");
+  for(var k=0;k<buttons.length;k++){
+    buttons[k].setAttribute("aria-pressed", k===i ? "true" : "false");
+  }
+  el("btnCheck").disabled = false;
+}
+
+function reveal(){
+  if(revealed || picked < 0) return;
+  revealed = true;
+  var right = (picked === current.answer);
+  var q = current.q;
+
+  state.results[q.id] = right;
+  state.seen++;
+
+  var buttons = el("opts").querySelectorAll(".opt");
+  for(var k=0;k<buttons.length;k++){
+    buttons[k].disabled = true;
+    if(k === current.answer) buttons[k].className = "opt is-right";
+    else if(k === picked) buttons[k].className = "opt is-wrong";
+  }
+
+  var fb = el("feedback");
+  fb.innerHTML = "";
+  var v = document.createElement("p");
+  v.className = "verdict " + (right ? "right" : "wrong");
+  v.textContent = right ? "Correct." : ("Incorrect. The answer is " + LETTERS[current.answer] + ".");
+  fb.appendChild(v);
+
+  var ul = document.createElement("ul");
+  ul.className = "rats";
+  current.pairs.forEach(function(pair,i){
+    var li = document.createElement("li");
+    var key = document.createElement("span");
+    key.className = "key"; key.textContent = LETTERS[i];
+    var txt = document.createElement("span");
+    txt.textContent = pair.why;
+    li.appendChild(key); li.appendChild(txt);
+    ul.appendChild(li);
+  });
+  fb.appendChild(ul);
+
+  el("live").textContent = (right ? "Correct. " : "Incorrect. The correct answer is " + LETTERS[current.answer] + ". ")
+    + current.pairs[current.answer].why;
+
+  /* missed questions come back later in the run */
+  if(!right){
+    var reinsert = Math.min(state.order.length, state.idx + 6);
+    state.order.splice(reinsert, 0, q.id);
+  }
+
+  el("btnCheck").hidden = true;
+  el("btnNext").hidden = false;
+  el("btnNext").focus();
+  save();
+}
+
+function next(){
+  state.idx++;
+  save();
+  if(state.idx >= state.order.length){ finish(); return; }
+  render();
+  el("stem").setAttribute("tabindex","-1");
+  el("stem").focus();
+}
+
+function finish(){
+  el("card").hidden = true;
+  el("start").hidden = true;
+  el("ledger").hidden = false;
+
+  var tally = {};
+  for(var i=1;i<=PRINCIPLES.length;i++) tally[i] = {c:0,n:0};
+  var totalRight = 0, totalSeen = 0, missed = [];
+  Object.keys(state.results).forEach(function(idStr){
+    var q = questionById(parseInt(idStr,10));
+    if(!q) return;
+    tally[q.p].n++;
+    totalSeen++;
+    if(state.results[idStr]){ tally[q.p].c++; totalRight++; }
+    else missed.push(q.id);
+  });
+
+  var pct = totalSeen ? Math.round((totalRight/totalSeen)*100) : 0;
+  el("ledgersum").textContent = totalSeen
+    ? totalRight + " correct out of " + totalSeen + " answered, or " + pct + "%. "
+      + (pct >= 75 ? "That is well above the 60% passing score."
+        : pct >= 60 ? "That clears the 60% passing score, with limited margin."
+        : "That is below the 60% passing score. The rows below show where to focus.")
+    : "You have not answered anything yet.";
+
+  var body = el("ledgerbody");
+  body.innerHTML = "";
+  for(var p=1;p<=PRINCIPLES.length;p++){
+    var tr = document.createElement("tr");
+    var t = tally[p];
+    var weak = t.n > 0 && (t.c / t.n) < 0.6;
+    if(weak) tr.className = "weak";
+    var num = document.createElement("td"); num.className="n";
+    num.textContent = (p<10?"0":"") + p;
+    var name = document.createElement("td"); name.textContent = PRINCIPLES[p-1];
+    var score = document.createElement("td"); score.className="n";
+    score.textContent = t.n ? (t.c + "/" + t.n + (weak ? "  \u25CF" : "")) : "\u2014";
+    tr.appendChild(num); tr.appendChild(name); tr.appendChild(score);
+    body.appendChild(tr);
+  }
+
+  el("btnRetryWrong").hidden = missed.length === 0;
+  el("btnRetryWrong").onclick = function(){
+    state = freshState(missed);
+    save(); render();
+  };
+  el("btnContinue").hidden = state.idx >= state.order.length;
+  el("ledgerhead").setAttribute("tabindex","-1");
+  el("ledgerhead").focus();
+  save();
+}
+
+/* ---------- wiring ---------- */
+el("btnStart").addEventListener("click", function(){
+  state = freshState(null); save(); render();
+});
+el("btnResume").addEventListener("click", function(){
+  if(state.idx >= state.order.length) finish(); else render();
+});
+el("btnCheck").addEventListener("click", reveal);
+el("btnNext").addEventListener("click", next);
+el("btnStop").addEventListener("click", finish);
+el("btnContinue").addEventListener("click", function(){ render(); });
+el("btnReset").addEventListener("click", function(){
+  clearSaved(); state = null;
+  el("ledger").hidden = true; el("card").hidden = true; el("start").hidden = false;
+  el("btnResume").hidden = true;
+  el("startmsg").textContent = "Progress cleared. Ready to begin.";
+  el("btnStart").focus();
+});
+
+document.addEventListener("keydown", function(e){
+  if(el("card").hidden) return;
+  var tag = (e.target.tagName || "").toLowerCase();
+  if(tag === "input" || tag === "textarea") return;
+  if(e.key >= "1" && e.key <= "4"){
+    var i = parseInt(e.key,10) - 1;
+    var buttons = el("opts").querySelectorAll(".opt");
+    if(buttons[i] && !revealed){ choose(i); e.preventDefault(); }
+  } else if(e.key === "Enter"){
+    if(!revealed && picked > -1){ reveal(); e.preventDefault(); }
+    else if(revealed){ next(); e.preventDefault(); }
+  }
+});
+
+/* ---------- highlight the section currently in view ---------- */
+(function(){
+  try {
+  if(!("IntersectionObserver" in window)) return;
+  var links = [].slice.call(document.querySelectorAll(".jump a"));
+  var targets = links.map(function(a){ return document.querySelector(a.getAttribute("href")); })
+                     .filter(Boolean);
+  if(!targets.length) return;
+  var visible = {};
+  var obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ visible[e.target.id] = e.isIntersecting; });
+    var active = null;
+    targets.forEach(function(t){ if(visible[t.id] && !active) active = t.id; });
+    links.forEach(function(a){
+      if(active && a.getAttribute("href") === "#" + active) a.setAttribute("aria-current","true");
+      else a.removeAttribute("aria-current");
+    });
+  }, { rootMargin: "-64px 0px -70% 0px" });
+  targets.forEach(function(t){ obs.observe(t); });
+  } catch(e){ /* scroll highlighting is optional; never block the quiz */ }
+})();
+
+/* restore a saved run */
+var saved = load();
+if(saved){
+  state = saved;
+  var done = Object.keys(saved.results).length;
+  el("btnResume").hidden = false;
+  el("startmsg").textContent = "You have a run in progress: " + done + " answered.";
+  el("btnStart").textContent = "Start a new set";
+}
+})();
+</script>
+</body>
+</html>
